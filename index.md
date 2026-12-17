@@ -1,9 +1,9 @@
 ---
 layout: page
-title: PekkiBuilds
+title: nomeleft
 ---
 
-# PekkiBuilds apps
+# nomeleft apps
 
 Public privacy and support information for our apps. / Sovellustemme tietosuoja- ja tukitiedot.
 
